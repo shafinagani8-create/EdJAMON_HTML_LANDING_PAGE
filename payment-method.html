@@ -1,0 +1,81 @@
+<section id="payment-method" class="payment-method-section">
+    <div class="payment-method-panel">
+        <div class="step-indicator">
+            <div class="step-progress">
+                <div class="step completed">✓</div>
+                <div class="step-line completed"></div>
+                <div class="step completed">✓</div>
+                <div class="step-line completed"></div>
+                <div class="step active">3</div>
+            </div>
+            <div class="step-labels">
+                <span class="step-label completed">Review order</span>
+                <span class="step-label completed">Delivery</span>
+                <span class="step-label active">Payment</span>
+            </div>
+        </div>
+
+        <div class="payment-method-header">
+            <h2>Choose payment method</h2>
+            <p class="step-progress-text">Step 3 of 3 - Select how you want to pay</p>
+        </div>
+
+        <div class="payment-methods-container">
+            <div class="payment-method-card cash-on-delivery">
+                <div class="method-radio">
+                    <input type="radio" id="cod" name="payment-method" value="cod" checked>
+                    <label for="cod">
+                        <div class="method-icon">💵</div>
+                        <div class="method-info">
+                            <h3>Cash on Delivery</h3>
+                            <p>Pay with cash when your order arrives</p>
+                        </div>
+                        <div class="method-check">
+                            <span class="checkmark"></span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <div class="payment-method-card prepay">
+                <div class="method-radio">
+                    <input type="radio" id="prepay" name="payment-method" value="prepay">
+                    <label for="prepay">
+                        <div class="method-icon">💳</div>
+                        <div class="method-info">
+                            <h3>Prepay (Online)</h3>
+                            <p>Pay now with debit/credit card or UPI</p>
+                        </div>
+                        <div class="method-check">
+                            <span class="checkmark"></span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="payment-summary">
+            <h3>Order total</h3>
+            <div class="summary-row">
+                <span>Item</span>
+                <span class="summary-item-name">Item name</span>
+                <span class="summary-item-price">₹0</span>
+            </div>
+            <div class="summary-row">
+                <span>Delivery fee</span>
+                <span></span>
+                <span>₹49</span>
+            </div>
+            <div class="summary-row total">
+                <span>Total amount</span>
+                <span></span>
+                <strong class="summary-total-price">₹49</strong>
+            </div>
+        </div>
+
+        <div class="payment-method-actions">
+            <button type="button" class="back-to-delivery-button">← Back to delivery</button>
+            <button type="button" class="confirm-payment-method-button">Confirm & Continue</button>
+        </div>
+    </div>
+</section>

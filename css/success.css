@@ -1,0 +1,267 @@
+.success-section {
+    padding: 60px 6%;
+    background: linear-gradient(135deg, #f0f9ff 0%, #f5f5f5 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-panel {
+    max-width: 900px;
+    width: 100%;
+    background: white;
+    border-radius: 20px;
+    padding: 40px 32px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    animation: slideUp 0.5s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.success-header {
+    text-align: center;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    background: linear-gradient(135deg, #ff6a2a, #ff5722);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    color: white;
+    box-shadow: 0 10px 30px rgba(255, 87, 34, 0.3);
+    animation: scaleIn 0.5s ease;
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+.success-header h2 {
+    font-size: 2.2rem;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.success-subtitle {
+    font-size: 1.05rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.success-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.success-card {
+    background: #f9f9f9;
+    border: 2px solid #e8e8e8;
+    border-radius: 14px;
+    padding: 20px;
+    transition: all 0.2s ease;
+}
+
+.success-card:hover {
+    border-color: #ff5722;
+    box-shadow: 0 8px 24px rgba(255, 87, 34, 0.1);
+}
+
+.success-card h3 {
+    font-size: 1.1rem;
+    color: #222;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.success-item-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.success-item-display > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.success-item-name {
+    font-weight: 600;
+    color: #222;
+    font-size: 0.95rem;
+}
+
+.success-item-qty {
+    font-size: 0.85rem;
+    color: #999;
+    margin-top: 2px;
+}
+
+.success-item-price {
+    color: #ff5722;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.success-fee-display {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #ddd;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.success-total-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.success-delivery-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.success-delivery-name {
+    font-weight: 700;
+    color: #222;
+    margin: 0;
+}
+
+.success-delivery-address {
+    color: #666;
+    line-height: 1.5;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.timing-card {
+    grid-column: 1 / -1;
+}
+
+.delivery-timing {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.timing-item {
+    background: white;
+    border: 2px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.timing-item:hover {
+    border-color: #ff5722;
+    background: #fff8f5;
+}
+
+.timing-label {
+    display: block;
+    font-size: 0.85rem;
+    color: #999;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.timing-value {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ff5722;
+}
+
+.success-actions {
+    text-align: center;
+    padding-top: 32px;
+    border-top: 2px solid #e8e8e8;
+}
+
+.order-id-text {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+}
+
+.order-id-text strong {
+    color: #ff5722;
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.order-again-button {
+    background: linear-gradient(90deg, #ff6a2a, #ff5722);
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 8px 30px rgba(255, 87, 34, 0.2);
+}
+
+.order-again-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(255, 87, 34, 0.3);
+}
+
+@media (max-width: 768px) {
+    .success-content {
+        grid-template-columns: 1fr;
+    }
+
+    .delivery-timing {
+        grid-template-columns: 1fr;
+    }
+
+    .success-panel {
+        padding: 24px 16px;
+    }
+
+    .success-header h2 {
+        font-size: 1.7rem;
+    }
+
+    .success-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+}

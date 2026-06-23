@@ -1,0 +1,88 @@
+<section id="detail" class="detail-section">
+    <div class="detail-panel">
+        <div class="order-header">
+            <div>
+                <h2>Product details</h2>
+                <p>Review the selected food item and buy it directly from here.</p>
+            </div>
+            <div class="order-status">Ready to buy</div>
+        </div>
+
+        <div class="detail-card">
+            <img class="detail-image" src="https://images.unsplash.com/photo-1523986371872-9d3ba2e2f4f4?w=500" alt="Food detail image">
+            <div class="detail-content">
+                <h3 class="detail-name">Select a dish</h3>
+                <p class="detail-desc">Click any menu item to view its details here.</p>
+                <div class="detail-meta">
+                    <span class="detail-price">₹0</span>
+                    <span class="detail-qty">Qty: 0 available</span>
+                </div>
+                <div class="detail-actions">
+                    <button class="buy-now-button" type="button">Buy now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay hidden" id="orderFormModal">
+        <div class="modal-card">
+            <button class="modal-close" type="button">×</button>
+            <h3>Place your order</h3>
+            <p>Ordering: <strong id="modalItemName">Selected item</strong> • <span id="modalItemPrice">₹0</span></p>
+            <form id="orderForm" class="modal-form">
+                <div class="form-group">
+                    <label for="fullName">Name</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="name@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                </div>
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address" rows="3" required placeholder="Enter your delivery address"></textarea>
+                </div>
+                <button type="submit" class="modal-submit-button">Place order</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay hidden" id="prepayModal">
+        <div class="modal-card">
+            <button class="modal-close" type="button">×</button>
+            <h3>Prepay your order</h3>
+            <p>Please review your order before you continue.</p>
+            <div class="prepay-summary">
+                <div class="summary-row">
+                    <span>Item</span>
+                    <strong id="prepayItemName">Selected item</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Customer</span>
+                    <span id="prepayCustomerName">-</span>
+                </div>
+                <div class="summary-row">
+                    <span>Phone</span>
+                    <span id="prepayCustomerPhone">-</span>
+                </div>
+                <div class="summary-row">
+                    <span>Email</span>
+                    <span id="prepayCustomerEmail">-</span>
+                </div>
+                <div class="summary-row">
+                    <span>Address</span>
+                    <span id="prepayCustomerAddress">-</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total to prepay</span>
+                    <strong id="prepayTotalPrice">₹0</strong>
+                </div>
+            </div>
+            <button class="prepay-confirm-button" type="button">Confirm prepay</button>
+        </div>
+    </div>
+</section>

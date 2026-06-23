@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Foodie's Restaurant</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/hero.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">🍔 Foodie's</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#menu">Menu</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="product-detail-section">
+            <div class="product-detail-container">
+                <a href="index.html#menu" class="back-link">← Back to Menu</a>
+                
+                <div class="product-detail-card">
+                    <div class="product-image-wrapper">
+                        <img id="productImage" src="" alt="Product" class="product-image">
+                    </div>
+                    
+                    <div class="product-info">
+                        <h1 id="productName">Select a product</h1>
+                        <p id="productDesc" class="product-description">Product details will appear here</p>
+                        
+                        <div class="product-price-section">
+                            <span class="price-label">Price</span>
+                            <span id="productPrice" class="price">₹0</span>
+                        </div>
+                        
+                        <div class="product-actions">
+                            <button id="buyNowBtn" class="buy-now-button">Buy Now</button>
+                        </div>
+                        
+                        <div class="product-details-info">
+                            <h3>Why choose us?</h3>
+                            <ul>
+                                <li>🍃 Fresh ingredients sourced daily</li>
+                                <li>👨‍🍳 Prepared by experienced chefs</li>
+                                <li>⚡ Quick delivery to your doorstep</li>
+                                <li>✨ Best quality guaranteed</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Order Form Modal -->
+    <div class="modal-overlay hidden" id="orderFormModal">
+        <div class="modal-card">
+            <button class="modal-close" type="button">×</button>
+            <h3>Place Your Order</h3>
+            <p>Ordering: <strong id="modalItemName">Item</strong> • <span id="modalItemPrice">₹0</span></p>
+            <form id="orderForm" class="modal-form">
+                <div class="form-group">
+                    <label for="fullName">Name *</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="10-digit phone number">
+                </div>
+                <div class="form-group">
+                    <label for="address">Delivery Address *</label>
+                    <textarea id="address" name="address" rows="3" required placeholder="Enter your full delivery address"></textarea>
+                </div>
+                <button type="submit" class="modal-submit-button">Place Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- QR Code Modal -->
+    <div class="modal-overlay hidden" id="qrModal">
+        <div class="modal-card qr-modal-card">
+            <button class="modal-close" type="button">×</button>
+            <h3>Order Placed Successfully! 🎉</h3>
+            <p>Scan this QR code to track your order</p>
+            <div class="qr-code-container">
+                <img id="qrCode" src="" alt="Order QR Code" class="qr-code">
+            </div>
+            <div class="order-summary-modal">
+                <div class="summary-item">
+                    <span>Order ID</span>
+                    <strong id="orderId">#12345</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Customer</span>
+                    <strong id="customerNameDisplay">John Doe</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Total Amount</span>
+                    <strong id="totalAmountDisplay">₹298</strong>
+                </div>
+            </div>
+            <button id="completeBtn" class="complete-button">Order Completed</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Foodie's Restaurant. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Toaster Notification -->
+    <div id="toaster" class="toaster"></div>
+
+    <script src="scripts/product.js"></script>
+</body>
+</html>
