@@ -3,6 +3,7 @@ const sections = [
     { id: 'menu-section', src: 'scripts/menu.html' },
     { id: 'about-section', src: 'about.html' },
     { id: 'contact-section', src: 'contact.html' },
+    { id: 'footer-section', src: 'scripts/footer.html' },
 ];
 
 async function loadSection(containerId, src) {

@@ -1,0 +1,137 @@
+/* Footer Styles */
+.site-footer {
+    background-color: #222;
+    color: #fff;
+    padding: 40px 20px 20px;
+    margin-top: 60px;
+    border-top: 3px solid #ff6b35;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 30px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-column h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #ff6b35;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Company Details Column */
+.company-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #ff6b35;
+}
+
+.company-tagline {
+    font-size: 0.95rem;
+    font-style: italic;
+    margin-bottom: 15px;
+    color: #ccc;
+}
+
+/* Quick Links Column */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+    color: #ff6b35;
+    text-decoration: underline;
+}
+
+/* Contact Information Column */
+.contact-info {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.contact-info p {
+    margin: 6px 0;
+    color: #aaa;
+}
+
+.contact-info strong {
+    color: #ff6b35;
+}
+
+.contact-info a {
+    color: #ff6b35;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #ffb347;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    text-align: center;
+    color: #888;
+    font-size: 0.85rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-column h3 {
+        margin-top: 20px;
+    }
+
+    .site-footer {
+        padding: 30px 15px 15px;
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-footer {
+        padding: 20px 10px 10px;
+    }
+
+    .footer-container {
+        gap: 15px;
+    }
+
+    .footer-column h3 {
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+
+    .company-name {
+        font-size: 1.2rem;
+    }
+}
